@@ -12,3 +12,6 @@ the videos within describe all aspects of level design; from the initial design 
 
 the topics covered in the book can be universally applied to level design in general. the concepts can be applied to any modern game, although the most attention has been given to first person games.
 
+***
+
+the industry itself never raelly settled on a specific definition for a level designer's responsibilityes
