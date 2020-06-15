@@ -1,13 +1,13 @@
 # Video types
-Map creation
-Principles of LD
-Map criticism
-Unreal Dev
-Commentary
+Map creation  
+Principles of LD  
+Map criticism  
+Unreal Dev  
+Commentary  
 
 # Level Design
-Principles
+Principles  
 
 # Unreal Engine
-Shortcuts
-First Map
+Shortcuts  
+First Map  
