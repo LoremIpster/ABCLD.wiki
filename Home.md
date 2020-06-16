@@ -1,6 +1,6 @@
 # Video types
 * Map creation  
-* Basics
+* Principles
   * floorplans
   * interaction
   * storytelling
@@ -10,10 +10,7 @@
   * atmosphere / immersion
 * Map criticism  
 * Unreal Dev  
-* Commentary  
-
-# Level Design
-Principles  
+* Commentary   
 
 # Unreal Engine
 Shortcuts  
