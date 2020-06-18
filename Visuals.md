@@ -1,6 +1,6 @@
 ## Composition
 
-_ notes on ''gameplay is king''_
+_notes on ''gameplay is king''_
 
 designers often make the mistake of ﬁnishing a level too quickly. a couple of crates over here, some big lamps here and here, some buildings around the outside, and voilà! The geometry may show the player where the walls and ﬂoors are, but it fails to communicate emotion or create any sort of atmosphere.
 
