@@ -74,3 +74,5 @@ Totten page 123
 where am i
 where should i go
 how do i get there
+
+our first reflex is alwys to get our bearings on
