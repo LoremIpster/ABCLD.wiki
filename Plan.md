@@ -18,14 +18,19 @@ level design has always been in an identity crisis
 # Principles
 
 ## form follows function
+experience is key
+
+## level design is applied game design
+
+## level design is time and space
 
 ## Vitruvius: firmitas, utilitas, venustas (firmness, utility, delight)
 
 the game must work
-
 the gamespace must be usable
-
 the gamespace must be rewarding to go through
+
+
 
 # Elements
 
@@ -39,7 +44,15 @@ the gamespace must be rewarding to go through
 
 ## staircase placement
 
-# tricks
+## binary choices
+left or right
+
+## single scan vs multiple scan spaces
+Totten page 123
+
+## meaningful navigation choices
+
+# Tricks
 
 ## insert mannequin or familiar object for scale
 
@@ -48,3 +61,10 @@ the gamespace must be rewarding to go through
 ## explore and re-bind hotkeys
 
 ## grid and snapping
+
+## 3D surveying
+(arpentage)
+
+## use parti sketches
+
+## propose multiple solutions
