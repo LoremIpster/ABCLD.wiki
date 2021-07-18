@@ -68,3 +68,9 @@ Totten page 123
 ## use parti sketches
 
 ## propose multiple solutions
+
+# three questions
+
+where am i
+where should i go
+how do i get there
