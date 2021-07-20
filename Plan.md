@@ -52,6 +52,17 @@ Totten page 123
 
 ## meaningful navigation choices
 
+## onboarding 
+arrival in spaces
+point of view from arrival
+totten 152
+
+## push players onto vistas 
+
+## tall to small, small to tall
+
+## narrow vs large
+
 # Tricks
 
 ## insert mannequin or familiar object for scale
@@ -69,10 +80,13 @@ Totten page 123
 
 ## propose multiple solutions
 
-# three questions
+## three questions
 
 where am i
 where should i go
 how do i get there
 
 our first reflex is alwys to get our bearings on
+
+## use contrasting spatial conditions
+totten 153
