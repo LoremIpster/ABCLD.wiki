@@ -118,3 +118,15 @@ foreground, background
 ## counterpoint
 
 relationship to landmark 
+
+## Arrival
+
+sight lines, pathways, dramatic lead-ups and ambiguity about the nature of where you are going.
+
+## rhizome
+
+tout connecte 'a tout
+
+powers club
+
+## prospect and refuge
