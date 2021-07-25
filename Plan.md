@@ -90,3 +90,10 @@ our first reflex is alwys to get our bearings on
 
 ## use contrasting spatial conditions
 totten 153
+
+## Create dynamic composition in symmetric layouts 
+
+corner to corner nav 
+
+linear nav = stable, imposing
+
