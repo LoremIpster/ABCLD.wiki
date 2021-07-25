@@ -97,3 +97,24 @@ corner to corner nav
 
 linear nav = stable, imposing
 
+## informed simplicity
+
+room-corridor-room: too simple
+room full of covers: complicated
+complex room: informed simplicity
+
+## hierarchy
+
+navigation of the eye. not just based on a single frame; also considering time passing and movement in the room
+
+## composition
+
+POV position. POI position. 
+
+lower layout in between POV/POI to give more importance to POI
+
+foreground, background
+
+## counterpoint
+
+relationship to landmark 
