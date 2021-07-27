@@ -130,3 +130,9 @@ tout connecte 'a tout
 powers club
 
 ## prospect and refuge
+
+## repetition
+
+powers club's spiral staircase
+
+monotony has a usage
