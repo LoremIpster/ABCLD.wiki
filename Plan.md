@@ -9,6 +9,14 @@ theory designers: software is a mean to an end
 
 practice designer: open unreal and master the tools
 
+les écoles de métier 
+les cercles académiques
+
+les deux ne se parlent pas
+
+theory designers: tour d’ivoire
+practice designer: stagnation
+
 *level design is a difficult discipline to isolate as having one correct methodology*
 
 there is an accepted way of making 3D art and animation
