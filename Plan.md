@@ -140,3 +140,12 @@ monotony has a usage
 ## molécule design
 
 ## steiner point space
+
+## hubs
+totten 174
+hubs manage player goals
+central points from which to jump from game space to game space
+
+## legibility
+totten 180
+landmarks, paths, nodes, districts, boundaries
