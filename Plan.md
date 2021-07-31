@@ -148,4 +148,8 @@ central points from which to jump from game space to game space
 
 ## legibility
 totten 180
-landmarks, paths, nodes, districts, boundaries
+* landmarks
+* paths
+* nodes
+* districts
+* boundaries
