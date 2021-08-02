@@ -96,6 +96,21 @@ how do i get there
 
 our first reflex is alwys to get our bearings on
 
+# use blocks and blueprints 
+painter palette metaphor 
+
+# legobox rather than graybox 
+argue against level art
+use generic styles
+forces you to develop VD
+specific pieces spark ideas 
+
+# visual direction
+not the art directors job
+your job
+
+***
+
 ## use contrasting spatial conditions
 totten 153
 
