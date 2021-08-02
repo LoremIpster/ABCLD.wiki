@@ -87,6 +87,7 @@ totten 152
 ## use parti sketches
 
 ## propose multiple solutions
+never only try one solution
 
 ## three questions
 
