@@ -38,7 +38,10 @@ the game must work
 the gamespace must be usable
 the gamespace must be rewarding to go through
 
+# 101 things-like
+shot the door before the key
 
+# offer weight to choices
 
 # Elements
 
